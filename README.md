@@ -63,7 +63,7 @@ It knows the scopes and controls of Final Cut Pro 11, DaVinci Resolve 20 and Pre
 - One still says nothing about how a mask or a grade holds in motion.
 - The numbers describe the pixels of the file you gave it. They are not IRE, nits or your scopes.
 - Nobody has tested it blind against professional colorists. The automated tests check the tools and the rules in the text, not taste.
-- Checked with Claude and Codex only, details in [docs/COMPATIBILITY.md](docs/COMPATIBILITY.md).
+- Checked with Claude, Codex and ChatGPT only. ChatGPT compresses attached images, so its numbers can be slightly off. Details in [docs/COMPATIBILITY.md](docs/COMPATIBILITY.md).
 - Your frame goes to the company behind your assistant, as with any image you attach. The scripts themselves send nothing anywhere.
 
 ## How it differs
