@@ -1,0 +1,30 @@
+name: What happened on your frame / Что вышло на твоём кадре
+description: Four short questions. English or Russian. / Четыре коротких вопроса, можно по-русски.
+title: "Frame: "
+body:
+  - type: textarea
+    id: changed
+    attributes:
+      label: What changed on your frame after the advice? / Что изменилось на кадре после совета?
+      description: Better, worse, nothing, or you kept it as it was. / Стало лучше, хуже, никак или оставил как было.
+    validations:
+      required: true
+  - type: textarea
+    id: asked
+    attributes:
+      label: What did you ask, and what did the skill answer? / Что спросил и что навык ответил?
+      description: Paste the answer if you can. Remove file paths and client names first. / Если можно, вставь ответ. Убери пути к файлам и имена клиентов.
+    validations:
+      required: true
+  - type: textarea
+    id: wrong
+    attributes:
+      label: Where was it wrong or unclear? / Где навык ошибся или был непонятен?
+  - type: input
+    id: setup
+    attributes:
+      label: Editor and assistant / Программа монтажа и ассистент
+      placeholder: Final Cut Pro 11.1.1, Claude Code
+  - type: markdown
+    attributes:
+      value: This page is public. Attach a frame only if you may publish it. / Страница открыта всем. Прикладывай кадр, только если его можно публиковать.
